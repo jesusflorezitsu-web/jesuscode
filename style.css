@@ -1,0 +1,202 @@
+/* Variables de diseño y reset básico */
+:root {
+    --bg-color: #f4f7f6;
+    --card-bg: #ffffff;
+    --text-primary: #2c3e50;
+    --text-secondary: #7f8c8d;
+    --accent-color: #25d366; /* Verde WhatsApp */
+    --accent-hover: #128c7e;
+    --shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+    --border-radius: 16px;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: var(--bg-color);
+    color: var(--text-primary);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+/* Tarjeta Principal */
+.profile-card {
+    background-color: var(--card-bg);
+    max-width: 550px;
+    width: 100%;
+    padding: 40px;
+    border-radius: var(--border-radius);
+    box-shadow: var(--shadow);
+    margin-bottom: 20px;
+}
+
+/* Encabezado e Imagen */
+.profile-header {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.avatar-container {
+    width: 150px;
+    height: 150px;
+    margin: 0 auto 15px;
+    border-radius: 50%;
+    overflow: hidden;
+    border: 4px solid #eceff1;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.profile-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+}
+
+.profile-header h1 {
+    font-size: 2rem;
+    font-weight: 700;
+    color: #1a252f;
+    margin-bottom: 5px;
+}
+
+.profile-header .role {
+    font-size: 1.1rem;
+    color: var(--text-secondary);
+    font-weight: 500;
+}
+
+.divider {
+    border: 0;
+    height: 1px;
+    background: #e2e8f0;
+    margin: 25px 0;
+}
+
+/* Secciones */
+.profile-section {
+    margin-bottom: 30px;
+}
+
+.profile-section h2 {
+    font-size: 1.3rem;
+    color: #1a252f;
+    margin-bottom: 15px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.profile-section h2 i {
+    color: #3498db;
+}
+
+/* Lista de Habilidades */
+.skills-list {
+    list-style: none;
+}
+
+.skills-list li {
+    background-color: #f8fafc;
+    padding: 12px 15px;
+    border-radius: 8px;
+    margin-bottom: 10px;
+    border-left: 4px solid #3498db;
+    font-size: 0.95rem;
+    line-height: 1.5;
+}
+
+.skills-list strong {
+    color: #2c3e50;
+    display: block;
+    margin-bottom: 2px;
+}
+
+.skills-list span {
+    color: var(--text-secondary);
+}
+
+/* Caja de Proyectos */
+.project-box {
+    background-color: #f8fafc;
+    padding: 20px;
+    border-radius: 8px;
+    border: 1px solid #e2e8f0;
+}
+
+.project-box h3 {
+    font-size: 1.1rem;
+    color: #2c3e50;
+    margin-bottom: 5px;
+}
+
+.project-box p {
+    color: var(--text-secondary);
+    font-size: 0.95rem;
+    line-height: 1.5;
+}
+
+/* Botón de Acción */
+.contact-action {
+    text-align: center;
+    margin-top: 20px;
+}
+
+.btn-contact {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    background-color: var(--accent-color);
+    color: white;
+    text-decoration: none;
+    padding: 14px 30px;
+    font-size: 1.1rem;
+    font-weight: 600;
+    border-radius: 30px;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+    box-shadow: 0 4px 15px rgba(37, 211, 102, 0.3);
+}
+
+.btn-contact:hover {
+    background-color: var(--accent-hover);
+    transform: translateY(-2px);
+}
+
+/* Footer */
+.profile-footer {
+    text-align: center;
+    font-size: 0.9rem;
+    color: var(--text-secondary);
+    line-height: 1.6;
+}
+
+.profile-footer p {
+    display: inline-block;
+    margin: 0 15px;
+}
+
+.profile-footer i {
+    margin-right: 5px;
+    color: #a0aec0;
+}
+
+/* Ajuste Responsivo */
+@media (max-width: 600px) {
+    .profile-card {
+        padding: 25px 20px;
+    }
+    .profile-footer p {
+        display: block;
+        margin: 5px 0;
+    }
+}
